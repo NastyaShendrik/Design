@@ -1,0 +1,6 @@
+start
+.
+..
+tmp
+shendrik.pro
+done

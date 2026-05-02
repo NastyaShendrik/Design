@@ -1,0 +1,8 @@
+/Users/anastasiyashendrik/Documents/Portfolio2026/.deploy-test.txt
+/Users/anastasiyashendrik/Documents/Portfolio2026/deploy-log.txt
+/Users/anastasiyashendrik/Documents/Portfolio2026/deploy_ftp.py
+/Users/anastasiyashendrik/Documents/Portfolio2026/file-count.txt
+/Users/anastasiyashendrik/Documents/Portfolio2026/file-list.txt
+/Users/anastasiyashendrik/Documents/Portfolio2026/shell-out.txt
+/Users/anastasiyashendrik/Documents/Portfolio2026/shell-out2.txt
+/Users/anastasiyashendrik/Documents/Portfolio2026/tools-check.txt
