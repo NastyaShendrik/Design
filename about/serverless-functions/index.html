@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Serverless Functions case study by Nastya Shendrik — improving developer experience in an event-driven cloud service."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nastya Shendrik" />
+    <meta property="og:url" content="https://shendrik.pro/serverless-functions/" />
+    <meta property="og:title" content="Serverless Functions | Nastya Shendrik" />
+    <meta
+      property="og:description"
+      content="Serverless Functions case study by Nastya Shendrik — improving developer experience in an event-driven cloud service."
+    />
+    <meta property="og:image" content="https://shendrik.pro/img/Cover.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Serverless Functions | Nastya Shendrik" />
+    <meta
+      name="twitter:description"
+      content="Serverless Functions case study by Nastya Shendrik — improving developer experience in an event-driven cloud service."
+    />
+    <meta name="twitter:image" content="https://shendrik.pro/img/Cover.png" />
+    <title>Serverless Functions | Nastya Shendrik</title>
+    <link rel="icon" href="../img/fav.png" type="image/png" />
+    <link rel="stylesheet" href="../tokens.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="case-shell">
+      <header class="case-header">
+        <div class="bar__inner">
+          <a class="ds-link ds-link--default" href="../">Nastya Shendrik</a>
+          <a class="ds-link ds-link--default" href="https://t.me/nastyashendrik?text=Hi!">Say Hi</a>
+        </div>
+      </header>
+
+      <main class="case-main">
+        <article class="case-content">
+          <img
+            class="case-title-image"
+            src="../img/Logo.svg"
+            width="237"
+            height="92"
+            alt="cloud.ru"
+          />
+
+          <h1 class="text-h1">Serverless Functions</h1>
+          <p class="text-body">
+            Improving developer experience in an event-driven cloud service
+          </p>
+
+          <img
+            class="case-image"
+            src="../img/Function%20details.png"
+            alt="Function details and debugging experience"
+          />
+
+          <section class="case-section">
+            <h2 class="text-h2">Overview</h2>
+            <p class="text-body">
+              Serverless Functions is a customer-facing cloud service that allows developers to run
+              code in response to events without managing servers.
+            </p>
+            <p class="text-body">
+              The service is part of a broader cloud platform and is used to build event-driven and
+              scalable applications.
+            </p>
+            <p class="text-body">
+              The first version of the product was heavily based on competitor analysis.
+            </p>
+            <p class="text-body">
+              Over time, the team identified opportunities to significantly improve the developer
+              experience — while working strictly within an existing design system and predefined UI
+              components.
+            </p>
+          </section>
+
+          <section class="case-section">
+            <h2 class="text-h2">Context &amp; Challenge</h2>
+            <p class="text-body">
+              Despite being functionally complete, the initial version had several UX issues:
+            </p>
+            <ul class="text-body">
+              <li>Core workflows (function creation, debugging, testing) were fragmented</li>
+              <li>Developers had to navigate multiple screens to complete simple tasks</li>
+              <li>Debugging and iteration cycles were slow and cognitively demanding</li>
+              <li>The mental model of how functions work in the platform was unclear</li>
+            </ul>
+            <p class="text-body">
+              These issues increased time-to-first-success and made the product harder to adopt.
+            </p>
+            <p class="text-body"><strong>Constraints</strong></p>
+            <ul class="text-body">
+              <li>No changes to the visual language or design system components</li>
+              <li>Limited ability to introduce new UI patterns</li>
+              <li>Need to stay compatible with existing backend logic</li>
+            </ul>
+            <p class="text-body">
+              These constraints required focusing purely on workflow clarity and interaction design,
+              rather than UI polish.
+            </p>
+          </section>
+
+          <section class="case-section">
+            <h2 class="text-h2">My Role</h2>
+            <p class="text-body"><strong>Product Designer</strong></p>
+            <ul class="text-body">
+              <li>UX audit of the existing solution</li>
+              <li>Identifying usability and workflow issues</li>
+              <li>Redesigning core user flows</li>
+              <li>Planning and running usability testing</li>
+              <li>Synthesizing insights and presenting results to stakeholders</li>
+            </ul>
+          </section>
+
+          <section class="case-section">
+            <h2 class="text-h2">Design approach</h2>
+            <p class="text-body">
+              I started with a UX audit of the existing solution to identify friction points and
+              unnecessary steps.
+            </p>
+            <p class="text-body">
+              The main design goal was to reduce cognitive load and number of actions required to
+              reach a successful outcome.
+            </p>
+            <p class="text-body"><strong>Key principles:</strong></p>
+            <ul class="text-body">
+              <li>Fewer screens, clearer progression</li>
+              <li>Stronger alignment with developers’ mental models</li>
+              <li>Faster feedback during debugging and testing</li>
+            </ul>
+          </section>
+
+          <section class="case-section">
+            <h2 class="text-h2">Key design decisions</h2>
+
+            <h3 class="text-body-2">Simplified core workflows</h3>
+            <p class="text-body">
+              I restructured the main user flows to reduce the number of steps required to:
+            </p>
+            <ul class="text-body">
+              <li>create a function</li>
+              <li>debug and test execution</li>
+            </ul>
+            <p class="text-body">
+              Even visually, the updated user flows became significantly shorter and easier to follow.
+            </p>
+
+            <img
+              class="case-image"
+              src="../img/Userflow.png"
+              alt="Simplified user flows"
+            />
+
+            <h3 class="text-body-2">Clearer debugging experience</h3>
+            <p class="text-body">
+              Debugging is one of the most critical and stressful moments for developers.
+            </p>
+            <p class="text-body">The redesigned flow prioritizes:</p>
+            <ul class="text-body">
+              <li>immediate visibility of execution results</li>
+              <li>faster access to logs and errors</li>
+              <li>fewer context switches between screens</li>
+            </ul>
+            <p class="text-body">
+              This allowed developers to iterate faster and stay focused on problem-solving.
+            </p>
+
+            <h3 class="text-body-2">Progressive disclosure</h3>
+            <p class="text-body">
+              Instead of exposing all configuration options at once, the interface reveals complexity
+              progressively — only when it becomes relevant to the user.
+            </p>
+            <p class="text-body">
+              This approach reduced noise for less experienced users while keeping advanced options
+              accessible.
+            </p>
+          </section>
+
+          <section class="case-section">
+            <h2 class="text-h2">Usability testing</h2>
+
+            <img
+              class="case-image"
+              src="../img/Test.png"
+              alt="Usability testing"
+            />
+
+            <p class="text-body">
+              To validate the design decisions, I prepared a detailed usability testing guide.
+            </p>
+            <p class="text-body">
+              Each interaction point was linked to a specific hypothesis, with corresponding tasks
+              and questions.
+            </p>
+            <p class="text-body">
+              I conducted usability sessions, analyzed the results, and compiled a structured report
+              highlighting:
+            </p>
+            <ul class="text-body">
+              <li>confirmed hypotheses</li>
+              <li>unexpected user behavior</li>
+              <li>areas requiring further iteration</li>
+            </ul>
+            <p class="text-body">
+              The findings were presented to the team and used to refine the solution.
+            </p>
+          </section>
+
+          <section class="case-section">
+            <h2 class="text-h2">Outcome</h2>
+
+            <ul class="text-body">
+              <li>Core workflows became shorter and more predictable</li>
+              <li>Debugging and iteration cycles required fewer steps</li>
+              <li>The overall experience aligned better with developers’ mental models</li>
+            </ul>
+          </section>
+        </article>
+      </main>
+
+      <footer class="case-footer">
+        <div class="bar__inner">
+          <a class="ds-link ds-link--default" href="../cv/">CV</a>
+          <a class="ds-link ds-link--default" href="../postgresql/">PostgreSQL</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="../main.js"></script>
+  </body>
+</html>
