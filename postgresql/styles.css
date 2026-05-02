@@ -82,8 +82,10 @@ body {
 
 .case-title-image {
   display: block;
-  width: 196px;
+  width: 237px;
   height: 92px;
+  object-fit: contain;
+  object-position: left center;
   margin-bottom: 0px;
 }
 
